@@ -336,7 +336,7 @@ class BlazeBot:
                                     f"♻️ <b>Até Gale {self.martingale}</b>"
                                 )
                                 markup = InlineKeyboardMarkup()
-                                botao = InlineKeyboardButton("🎰 Aposte Aqui", url="https://blaze.bet.br/pt/games/double")
+                                botao = InlineKeyboardButton("🎰 Aposte Aqui", url="https://blaze.bet.br/r/RK4aP5")
                                 markup.add(botao)
                                 self.send_message(mensagem_sinal, reply_markup=markup)
                                 self.analise_open = True
@@ -350,7 +350,7 @@ class BlazeBot:
                                     f"♻️ <b>Até Gale {self.martingale}</b>"
                                 )
                                 markup = InlineKeyboardMarkup()
-                                botao = InlineKeyboardButton("🎰 Aposte Aqui", url="https://blaze.bet.br/pt/games/double")
+                                botao = InlineKeyboardButton("🎰 Aposte Aqui", url="https://blaze.bet.br/r/RK4aP5")
                                 markup.add(botao)
                                 self.send_message(mensagem_sinal, reply_markup=markup)
                                 self.analise_open = True
